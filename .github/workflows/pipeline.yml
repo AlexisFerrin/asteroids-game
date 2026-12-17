@@ -17,3 +17,14 @@ jobs:
           echo "SHA: ${{ github.sha }}"
           echo "Run ID: ${{ github.run_id }}"
           echo "Workflow: ${{ github.workflow }}"
+
+      - name: 2. Informacion del sistema
+        run: |
+          echo "=== 2. INFORMACION DEL SISTEMA ==="
+          echo "Fecha UTC: $(date -u '+%Y-%m-%d')"
+          echo "Hora UTC: $(date -u '+%H:%M:%S UTC')"
+          echo "Sistema Operativo: $(uname -o)"
+          echo "Kernel: $(uname -r)"
+          echo "Arquitectura: $(uname -m)"
+          echo "Hostname: $(hostname)"
+          echo "Directorio actual: $(pwd)"

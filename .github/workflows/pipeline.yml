@@ -41,3 +41,8 @@ jobs:
           find Ferrin-Alexis -type f -name "*.md" | sort
           echo "Total carpetas: $(find Ferrin-Alexis -mindepth 1 -maxdepth 1 -type d | wc -l)"
           echo "Total archivos .md: $(find Ferrin-Alexis -type f -name "*.md" | wc -l)"
+
+      - name: 4. Despliegue simulado
+        run: |
+          chmod +x scripts/index.sh
+          bash scripts/index.sh
